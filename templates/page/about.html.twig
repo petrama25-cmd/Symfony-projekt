@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}O nás{% endblock %}
+
+{% block body %}
+    <h1>O nás</h1>
+    <ul>
+        {% for member in team %}
+            <li>{{ member }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
